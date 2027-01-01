@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "version": 1
+  },
+  "schematic": {
+    "uuid": "5a155081-7a96-57fe-8139-e88d409437dc"
+  },
+  "boards": [],
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "net_settings": {
+    "classes": [],
+    "meta": {
+      "version": 3
+    },
+    "net_colors": []
+  }
+}
